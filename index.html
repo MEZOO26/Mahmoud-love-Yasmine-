@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#170817">
+<title>ياسو | نبض قلبي ❤️</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&family=Amiri:wght@400;700&display=swap');
+:root{--pink:#ffb2d0;--hot:#ff4f91;--gold:#f8dca4;--glass:#ffffff12}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;color:#fff;font-family:'Cairo',sans-serif;background:radial-gradient(ellipse at 15% 0%,#70234d 0,transparent 34%),radial-gradient(ellipse at 95% 40%,#492044 0,transparent 36%),linear-gradient(145deg,#100711,#210d22 58%,#100711);overflow-x:hidden}
+button,input{font:inherit}button{cursor:pointer}.hidden{display:none!important}
+#gate{min-height:100svh;display:grid;place-items:center;padding:20px;position:relative;overflow:hidden}
+.panel{width:min(100%,470px);padding:32px 24px;border:1px solid #ffffff30;border-radius:30px;background:#ffffff12;backdrop-filter:blur(18px);box-shadow:0 25px 90px #0009;text-align:center;position:relative;z-index:2}
+.heart-logo{font-size:72px;filter:drop-shadow(0 0 25px #ff4f91);animation:beat 1.5s infinite}
+@keyframes beat{50%{transform:scale(1.12)}}
+.kicker{color:var(--gold);letter-spacing:2px;font-size:13px}
+h1{font-size:clamp(36px,8vw,52px);line-height:1.3;margin:7px 0;color:#ffd8e7}
+.sub{line-height:2;color:#ffe5ef}
+input{width:100%;padding:15px;border-radius:15px;border:1px solid #ffffff40;background:#160b19;color:white;text-align:center;margin:12px 0;outline:none}
+input:focus{border-color:var(--pink);box-shadow:0 0 0 3px #ff9ac233}
+.btn{border:0;border-radius:15px;padding:13px 22px;font-weight:800;color:#3b1228;background:linear-gradient(120deg,#ffe1ec,#ff78ac);box-shadow:0 9px 28px #ff477e35}
+.btn.alt{background:#ffffff0d;border:1px solid #ffb4ce;color:#ffe5ef;box-shadow:none}
+#err{color:#ffc2d5;min-height:24px;font-size:14px}
+header{position:sticky;top:0;z-index:10;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 5%;background:#140915d9;backdrop-filter:blur(15px);border-bottom:1px solid #ffffff17}
+.brand{font-weight:900;color:#ffc6dc}
+nav{display:flex;gap:14px;flex-wrap:wrap}nav a{color:#ffe5ef;text-decoration:none;font-size:13px}
+main{width:min(1060px,92%);margin:auto}
+.hero{text-align:center;padding:80px 10px 55px;position:relative}
+.hero h2{font-size:clamp(39px,8vw,76px);line-height:1.25;margin:13px 0;background:linear-gradient(90deg,#fff0f6,#ff9fc4,#ffe7c1);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{max-width:760px;margin:18px auto;color:#f9dce8;line-height:2.2;font-size:17px}
+.pill{display:inline-block;padding:7px 15px;border:1px solid #ffb5d0;border-radius:99px;color:#ffd3e3;background:#ffffff0b}
+.section{padding:36px 0 52px;scroll-margin-top:90px}
+.section h3{text-align:center;color:#ffd0e1;font-size:29px;margin:0 0 23px}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:17px}
+.card{border:1px solid #ffffff20;border-radius:23px;padding:23px;background:linear-gradient(145deg,#ffffff17,#ffffff08);box-shadow:0 14px 40px #0002}
+.person{text-align:center}.person .emoji{font-size:42px}.person h4{font-size:20px;margin:8px 0 0;color:#ffd2e2}.date{color:#ffc0d6}
+.note-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}
+.note{padding:18px;border-radius:19px;background:#ffffff10;border:1px solid #ffffff1b;line-height:2;text-align:center;color:#ffe7ef}
+.note span{display:block;font-size:26px;margin-bottom:6px}
+.letter{font-size:17px;line-height:2.25;text-align:center;color:#ffeaf1}
+.poem{font-family:'Amiri',serif;font-size:22px;line-height:2.15;text-align:center;color:#ffe6ef;white-space:pre-line}
+.poem small{font-family:'Cairo',sans-serif;color:#ffb7d1;font-size:13px}
+.counter{text-align:center;line-height:2;color:#ffe0eb}.counter strong{font-size:29px;color:#ffb2d0}
+.actions{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:20px}
+#surpriseText{min-height:58px;text-align:center;color:#ffd5e4;font-size:18px;line-height:2;margin-top:17px}
+footer{text-align:center;padding:38px 15px 48px;color:#ffc8dc;border-top:1px solid #ffffff18;line-height:2.1}
+footer b{color:#fff0f6}
+.float{position:fixed;bottom:-40px;z-index:20;pointer-events:none;animation:rise linear forwards;opacity:.65}
+@keyframes rise{to{transform:translateY(-115vh) rotate(35deg);opacity:0}}
+@media(max-width:650px){header{align-items:flex-start;flex-direction:column}nav{gap:11px}.cards,.note-grid{grid-template-columns:1fr}.hero{padding-top:55px}}
+</style>
+</head>
+<body>
+<div id="gate">
+ <div class="panel">
+  <div class="heart-logo">❤️</div><div class="kicker">رسالة من محمود إلى ياسمين</div>
+  <h1>ياسو<br>نبض قلبي</h1>
+  <p class="sub">فيه كلام كتير مستخبي بين السطور… والنهارده جه وقته يوصلك يا ياسو. 💌</p>
+  <input id="pass" type="password" placeholder="اكتبي كلمة المرور" autocomplete="off" aria-label="كلمة المرور">
+  <button class="btn" id="enter">افتحي رسالتك ❤️</button><div id="err" aria-live="polite"></div>
+  <small style="color:#e9c5d5">مساحة صغيرة لكلام كبير من القلب</small>
+ </div>
+</div>
+
+<div id="site" class="hidden">
+<header><div class="brand">❤️ ياسو | نبض قلبي</div>
+<nav><a href="#letter">رسالتي</a><a href="#people">أصحاب الحكاية</a><a href="#words">كلام ليكي</a><a href="#poems">قصايد</a><a href="#wishes">أمنياتي</a></nav></header>
+<main>
+<section class="hero">
+ <span class="pill">من محمود إلى ياسمين بكل الحب والود 💗</span>
+ <h2>يا ياسو…<br>إنتِ حكاية حلوة</h2>
+ <p>يا حبيبتي، الصفحة دي معمولة مخصوص عشان أقولك إنك غالية، وإن وجودك بيضيف للحياة لون جميل. كل كلمة هنا رسالة تقدير واهتمام، وكل وردة فيها بتقولك: أتمنى لك دايمًا الفرح والراحة وابتسامة ما تغيبش.</p>
+ <div class="actions"><button class="btn" id="surprise">افتحي مفاجأة 💝</button><button class="btn alt" id="hearts">املئي الصفحة قلوب 💕</button></div>
+ <div id="surpriseText" aria-live="polite"></div>
+</section>
+
+<section class="section" id="people"><h3>أصحاب الحكاية 🌹</h3>
+ <div class="cards">
+  <div class="card person"><div class="emoji">🌹</div><h4>محمود أحمد محمد</h4><div class="date">24 / 4 / 2010</div><p class="sub">صاحب الرسالة</p></div>
+  <div class="card person"><div class="emoji">🌸</div><h4>ياسمين عبدالهادي شرف</h4><div class="date">26 / 6 / 2010</div><p class="sub">صاحبة الرسالة</p></div>
+ </div>
+</section>
+
+<section class="section" id="letter"><h3>رسالتي ليكي يا حبيبتي 💌</h3>
+ <div class="card letter">
+  يا ياسمين، يا ياسو، يا أجمل اسم ممكن يتكتب في أول رسالة…<br>
+  يمكن الكلام مهما كتر ما يوصفش قد إيه إنتِ إنسانة مميزة، بس أنا حبيت أعمل الصفحة دي عشان تفضلي فاكرة إن فيه حد بيتمنالك كل خير من قلبه. إنتِ أحلى حاجة في الدنيا كلها، وضحكتك من التفاصيل اللي بتخلّي اليوم ألطف، وكلامك له طابع جميل ومختلف.<br>
+  يا حبيبتي، أتمنى أشوفك دايمًا مبسوطة وناجحة، وتوصلي لكل حلم نفسك فيه. ولو يومك كان صعب، افتكري إنك قوية وتستاهلي كل حاجة حلوة. خليكي دايمًا على طبيعتك، بطريقتك وضحكتك وروحك الجميلة.<br>
+  من محمود ليكي: شكرًا على كل لحظة حلوة، وعلى كل ابتسامة، وعلى وجودك اللي بيخلّي للذكريات طعم أجمل. ربنا يحفظ قلبك ويفرحك ويكتبلك أيام تليق بجمال روحك. ❤️
+ </div>
+</section>
+
+<section class="section" id="words"><h3>كلام حلو مخصوص ليكي 🎀</h3>
+ <div class="note-grid">
+  <div class="note"><span>💗</span>إنتِ أحلى حاجة في الدنيا كلها، وأجمل صدفة ممكن تلوّن يومي.</div>
+  <div class="note"><span>🌷</span>يا حبيبتي، ضحكتك حكاية حلوة، أتمنى تفضلي تضحكي من قلبك دايمًا.</div>
+  <div class="note"><span>✨</span>إنتِ مش شبه حد، ليكي طريقتك وروحك وتفاصيلك اللي تميزك.</div>
+  <div class="note"><span>🫶</span>يا ياسو، وجودك غالي وكلامك بيفضل في البال حتى بعد ما اللحظة تعدّي.</div>
+  <div class="note"><span>🌙</span>لو الليل طال، أتمنى أحلامك تفضل منوّرة قلبك زي النجوم.</div>
+  <div class="note"><span>🦋</span>إنتِ تستاهلي حد يسمعك باهتمام، ويقدّر كلامك، ويحترم قلبك.</div>
+  <div class="note"><span>🌸</span>يا أجمل ياسمين، ربنا يجعل أيامك كلها ورد وفرحة وراحة بال.</div>
+  <div class="note"><span>💌</span>كل رسالة ليكي هي طريقة صغيرة أقول بيها: إنتِ إنسانة مهمة وغالية.</div>
+  <div class="note"><span>☀️</span>صباحك ضحكة، ويومك نجاح، وقلبك دايمًا مطمّن.</div>
+  <div class="note"><span>🎀</span>يا حبيبتي، خليكي واثقة إنك تستاهلي الكلام الحلو والمعاملة الطيبة.</div>
+  <div class="note"><span>💞</span>فيه ناس وجودها بيخلّي التفاصيل عادية تتحول لذكريات جميلة… وإنتِ منهم.</div>
+  <div class="note"><span>🌈</span>أتمنى كل باب حلو تخبطي عليه يتفتحلك، وكل حلم يقرب منك خطوة.</div>
+  <div class="note"><span>🥹</span>لو أقدر أهديكي حاجة، هتبقى أيام هادية وقلب مرتاح وفرحة من غير سبب.</div>
+  <div class="note"><span>🌹</span>يا ياسو، إنتِ وردة ليها لونها الخاص، ومكانها الجميل في الحكاية.</div>
+ </div>
+</section>
+
+<section class="section" id="poems"><h3>أبيات شعر من محمود لياسمين 📜</h3>
+ <div class="cards">
+  <div class="card poem">يا ياسمينُ وفي الحروفِ حكايةٌ<br>اسمٌ يمرُّ فيزهرُ البستانُ<br>لكِ من دعائي فرحةٌ وطمأنينةٌ<br>ويظلُّ دربُكِ بالنجاحِ يُصانُ<br><small>— كلمات أصلية لياسو</small></div>
+  <div class="card poem">يا زهرةً في القلبِ طابَ عبيرُها<br>يا ضحكةً تمحو عن الأيامِ عَناها<br>أتمنى لكِ خيرًا يطولُ مداهُ<br>وفرحةً تلقى الحياةُ صداها<br><small>— من محمود إلى ياسمين</small></div>
+  <div class="card poem">إن مرَّ يومٌ واختفى ضوءُ المساءِ<br>يبقى الأملُ في قلبِكِ مثلَ الضياءِ<br>كوني كما أنتِ الجميلةَ دائمًا<br>فالحلمُ يكبرُ بالثباتِ وبالرجاءِ<br><small>— أبيات ليكي</small></div>
+  <div class="card poem">يا ياسو يا اسمًا يزيّنُ خاطري<br>لكِ في الدعاءِ محبةٌ وسلامُ<br>أتمنى أن تبقى البشائرُ حولكِ<br>وتظلَّ تضحكُ في الحياةِ أيامُ<br><small>— قصيدة قصيرة</small></div>
+ </div>
+</section>
+
+<section class="section" id="wishes"><h3>أمنياتي ليكي يا حبيبتي 🌟</h3>
+ <div class="card letter">
+  أتمنى لكِ قلبًا لا يعرف الحزن طويلًا، ونجاحًا يفرحك، وصحبة طيبة تحترمك، وأيامًا فيها راحة ورضا. أتمنى تفضلي مؤمنة بنفسك، وتكملي طريقك خطوة بخطوة، وتحققي أحلامك الكبيرة والصغيرة. ولو احتجتي تفتكري حاجة من الصفحة دي، افتكري إنك تستاهلي الخير والاحترام والفرحة، كل يوم مش في المناسبات بس. 💗
+ </div>
+ <div class="counter" style="margin-top:24px">رسالة صغيرة بتتجدد كل مرة تضغطي فيها<br><strong>إنتِ غالية يا ياسو ❤️</strong></div>
+ <div class="actions"><button class="btn" id="more">قوليلي كلمة حلوة تانية 💕</button></div>
+ <div id="moreText" class="letter" style="margin-top:16px;color:#ffc9dc"></div>
+</section>
+</main>
+<footer id="footer">اتعملت مخصوص برسالة من محمود إلى ياسمين ❤️<br><b>تم صنع الموقع برعاية<br>𝑷𝒓𝒐𝒈𝒓𝒂𝒎𝒎𝒆𝒓 𝑴𝒂𝒛𝒆𝒏 𝑱𝒂𝒎𝒂𝒍</b><br>ياسو | نبض قلبي</footer>
+</div>
+<script>
+const passwords=["ياسو نبض القلب","26/6/2010"];
+const gate=document.getElementById("gate"),site=document.getElementById("site"),pass=document.getElementById("pass"),err=document.getElementById("err");
+function enter(){if(passwords.includes(pass.value.trim())){gate.classList.add("hidden");site.classList.remove("hidden");window.scrollTo(0,0);makeHearts(18)}else{err.textContent="كلمة المرور مش صحيحة، جرّبي تاني ❤️";pass.value="";pass.focus()}}
+document.getElementById("enter").addEventListener("click",enter);
+pass.addEventListener("keydown",e=>{if(e.key==="Enter")enter()});
+const lines=["يا ياسو، إنتِ أحلى حاجة في الدنيا كلها. 💗","يا حبيبتي، أتمنى الضحكة ما تفارقش وشك أبدًا. 🌸","وجودك بيضيف للحكاية لون جميل. ✨","ربنا يكتبلك فرحة أكبر من كل اللي بتتمنيه. 🌷","إنتِ غالية، وتستاهلي كل تقدير واحترام. 💌","خلي أحلامك كبيرة، وثقتك في نفسك أكبر. 🦋","يا أجمل ياسمين، يومك يبقى جميل شبه قلبك. ❤️"];
+function randomLine(){return lines[Math.floor(Math.random()*lines.length)]}
+document.getElementById("surprise").addEventListener("click",()=>{document.getElementById("surpriseText").textContent=randomLine();makeHearts(10)});
+document.getElementById("more").addEventListener("click",()=>{document.getElementById("moreText").textContent=randomLine();makeHearts(6)});
+document.getElementById("hearts").addEventListener("click",()=>makeHearts(30));
+function makeHearts(n){for(let i=0;i<n;i++){const el=document.createElement("div");el.className="float";el.textContent=["💗","💕","❤️","🌸","✨"][Math.floor(Math.random()*5)];el.style.left=Math.random()*100+"vw";el.style.fontSize=(16+Math.random()*24)+"px";el.style.animationDuration=(4+Math.random()*5)+"s";document.body.appendChild(el);setTimeout(()=>el.remove(),9500)}}
+setInterval(()=>{if(!site.classList.contains("hidden"))makeHearts(1)},5500);
+</script>
+</body>
+</html>
